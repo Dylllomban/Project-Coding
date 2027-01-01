@@ -31,4 +31,56 @@ This is my leading project🎖.
 ## Beras_Warung.py
 ### Features
 - Choose the type of rice
-- Calculate p 
+- Calculate payments
+- Display the receipt (total money, type of rice, and price)
+### Tech Stack
+- Python
+
+## Toy_Store.py
+### Features
+- Choose the type of toy
+- Calculate payments
+- Display the receipt (total money, type of toy, price, and change)
+### Tech Stack
+- Python
+
+## Nilai_siswa.py
+### Features
+- Input student names and scores
+- Calculate grades
+- Display the list of student data
+### Tech Stack
+- Python
+
+## kalk.py
+### Features
+- Choose numbers and the type of operation
+- Calculate results
+- Display the results
+### Tech Stack
+- Python
+
+## Sys_SPBU.py
+### Features
+- Choose the type of gasoline
+- Calculate payments
+- Display the receipt (total money, type of gasoline, and price)
+### Tech Stack
+- Python
+
+## Recipt_IceCream.py
+### Features
+- Choose the cone and ice cream type
+- Select more than one flavor
+- Calculate payments
+- Display the receipt (type, flavors, and total payment)
+### Tech Stack
+- Python
+
+## aboutyou.py
+### Features
+- Play the lyrics
+- Use time delays
+- Display the lyrics
+### Tech Stack
+- Python
