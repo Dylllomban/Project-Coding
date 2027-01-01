@@ -1,3 +1,4 @@
+# Author: Dylan Lomban
 import os
 import sys
 
