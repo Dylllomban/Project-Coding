@@ -1,18 +1,24 @@
 # Project-Coding
-My first simple projects written in Python.
+Author: Dylan Lomban
 
+Here are my simple early projects written in python language from high school ⌨️.
 ## Why I Made This Project
-- To learn how to build a program
-- To improve my coding skills and logical thinking
-- To showcase what I have learned
+- To learn how to build a program📱
+- To improve my coding skills and logical thinking 🧠⚡
+- To showcase what I have learned ✨
 
 ## Note
-These codes are made by a high school student, so there may still be some bugs in the system or code.
-Thank you!
+These codes are made by a high school student, so there may still be some bugs in the system or code.👨‍🎨🫨
+Thank you!👻
 
-# Projects
-Here are my early projects from high school:
+## How to Run?
+- install the Virtua machine (VirtualBox)
+- install python language
+- connect the python language to (VB)
+- make a file and Copy-Paste My code to your file
+- Run the Code
 
+# Project:
 ## Frag_Store.py
 ### Features
 - Recommend perfume types, varieties, and options suited to the user
@@ -21,7 +27,7 @@ Here are my early projects from high school:
 ### Tech Stack
 - Python
 
-## Beras_Warung.py
+## Beras_Warung.py 
 ### Features
 - Choose the type of rice
 - Calculate payments
