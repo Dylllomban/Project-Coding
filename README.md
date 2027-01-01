@@ -15,7 +15,7 @@ this is all my first project in High School
   - recommending the types, varieties, and perfumes that are suitable for you
   - calculating the payments
   - display the Receiptt (Money totals, Price, and the Change.
-  ### Tesch Stack
+  ### Tech Stack
    - Python
 
 ## Beras_Warung.py
@@ -23,7 +23,7 @@ this is all my first project in High School
   - input type of rice
   - calculating the payments
   - display the Receiptt (Money totals, Type of Rice, And Price)
-  ### Tesch Stack
+  ### Tech Stack
    - Python
 
 ## Toy_Store.py
@@ -31,7 +31,7 @@ this is all my first project in High School
   - input type of Toy
   - calculating the payments
   - display the Receiptt (Money totals, Type of toy, Change, And Price)
-  ### Tesch Stack
+  ### Tech Stack
    - Python
 
 ## Nilai_siswa.py
@@ -39,7 +39,7 @@ this is all my first project in High School
   - input name and score of students
   - calculating grades
   - display the list of student data
-  ### Tesch Stack
+  ### Tech Stack
    - Python
 
 ## kalk.py
@@ -47,7 +47,7 @@ this is all my first project in High School
   - input numbers and type of operation
   - calculating results
   - display the results
-  ### Tesch Stack
+  ### Tech Stack
    - Python
 
 ## Sys_SPBU.py
@@ -55,7 +55,7 @@ this is all my first project in High School
   - input type of gasoline
   - calculating the payments
   - display the Receiptt (Money totals, type of gasoline, And Price)
-  ### Tesch Stack
+  ### Tech Stack
    - Python
 
 ## Recipt_IceCream.py
@@ -64,7 +64,7 @@ this is all my first project in High School
   - select more than 1 flavor
   - calculating the payments
   - display the Receiptt ( Type, flavor, And total payment)
-  ### Tesch Stack
+  ### Tech Stack
    - Python
 
 ## aboutyou.py
@@ -72,5 +72,5 @@ this is all my first project in High School
   - Run the lyrics
   - using delays 
   - display the lyrics
-  ### Tesch Stack
+  ### Tech Stack
    - Python
