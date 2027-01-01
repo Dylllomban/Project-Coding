@@ -1,3 +1,4 @@
+# Author: Dylan Lomban
 print ("==================== SISTEM BERAS WARUNG ====================")
 
 print ("\nPilih Jenis Beras:")
