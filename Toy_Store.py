@@ -1,3 +1,4 @@
+# Author: Dylan Lomban
 print ("===============Toys Store================")
 
 print ("\nChoose type of toys")
