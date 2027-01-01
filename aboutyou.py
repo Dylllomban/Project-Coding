@@ -1,3 +1,4 @@
+# Author: Dylan Lomban
 import time
 from threading import Thread, Lock
 import sys
