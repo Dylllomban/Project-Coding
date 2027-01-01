@@ -1,76 +1,79 @@
 # Project-Coding
-First simple project with Python language
-## Why i made this project?
-- To learn how to make a program
-- to improve skill and logical thinking
-- to show results from skill that i learn
-## Attention
-The code is developing by a student, so maybe there are have some of bug of the system/code
-thankyou
+My first simple projects written in Python.
 
-# Project
-this is all my first project in High School
+## Why I Made This Project
+- To learn how to build a program
+- To improve my coding skills and logical thinking
+- To showcase what I have learned
+
+## Note
+These codes are made by a high school student, so there may still be some bugs in the system or code.
+Thank you!
+
+# Projects
+Here are my early projects from high school:
+
 ## Frag_Store.py
-  ### Features
-  - recommending the types, varieties, and perfumes that are suitable for you
-  - calculating the payments
-  - display the Receiptt (Money totals, Price, and the Change.
-  ### Tech Stack
-   - Python
+### Features
+- Recommend perfume types, varieties, and options suited to the user
+- Calculate payments
+- Display the receipt (total money, price, and change)
+### Tech Stack
+- Python
 
 ## Beras_Warung.py
-  ### Features
-  - input type of rice
-  - calculating the payments
-  - display the Receiptt (Money totals, Type of Rice, And Price)
-  ### Tech Stack
-   - Python
+### Features
+- Choose the type of rice
+- Calculate payments
+- Display the receipt (total money, type of rice, and price)
+### Tech Stack
+- Python
 
 ## Toy_Store.py
-  ### Features
-  - input type of Toy
-  - calculating the payments
-  - display the Receiptt (Money totals, Type of toy, Change, And Price)
-  ### Tech Stack
-   - Python
+### Features
+- Choose the type of toy
+- Calculate payments
+- Display the receipt (total money, type of toy, price, and change)
+### Tech Stack
+- Python
 
 ## Nilai_siswa.py
-  ### Features
-  - input name and score of students
-  - calculating grades
-  - display the list of student data
-  ### Tech Stack
-   - Python
+### Features
+- Input student names and scores
+- Calculate grades
+- Display the list of student data
+### Tech Stack
+- Python
 
 ## kalk.py
-  ### Features
-  - input numbers and type of operation
-  - calculating results
-  - display the results
-  ### Tech Stack
-   - Python
+### Features
+- Choose numbers and the type of operation
+- Calculate results
+- Display the results
+### Tech Stack
+- Python
 
 ## Sys_SPBU.py
-  ### Features
-  - input type of gasoline
-  - calculating the payments
-  - display the Receiptt (Money totals, type of gasoline, And Price)
-  ### Tech Stack
-   - Python
+### Features
+- Choose the type of gasoline
+- Calculate payments
+- Display the receipt (total money, type of gasoline, and price)
+### Tech Stack
+- Python
 
 ## Recipt_IceCream.py
-  ### Features
-  - input type of cone and ice cream
-  - select more than 1 flavor
-  - calculating the payments
-  - display the Receiptt ( Type, flavor, And total payment)
-  ### Tech Stack
-   - Python
+### Features
+- Choose the cone and ice cream type
+- Select more than one flavor
+- Calculate payments
+- Display the receipt (type, flavors, and total payment)
+### Tech Stack
+- Python
 
 ## aboutyou.py
-  ### Features
-  - Run the lyrics
-  - using delays 
-  - display the lyrics
-  ### Tech Stack
-   - Python
+### Features
+- Play the lyrics
+- Use time delays
+- Display the lyrics
+### Tech Stack
+- Python
