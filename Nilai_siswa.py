@@ -1,3 +1,4 @@
+# Author: Dylan Lomban
 jumlah_siswa = int(input("berapa banyak siswa yang akan diberi nilai?"))
 
 data_siswa = []
