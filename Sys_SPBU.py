@@ -1,3 +1,4 @@
+# Author: Dylan Lomban
 print ("================ SISTEM SPBU =================")
 
 print ("\nPilih jenis BBM")
