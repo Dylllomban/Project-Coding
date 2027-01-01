@@ -4,7 +4,7 @@ jumlah_siswa = int(input("berapa banyak siswa yang akan diberi nilai?"))
 data_siswa = []
 
 for i in range(jumlah_siswa):
-    print(f"\n=== Data Siswa PAB XIV {i + 1} ===")
+    print(f"\n=== Data Siswa {i + 1} ===")
     nama = input("\nMasukan Nama Siswa : ")
     nilai = int(input("\nMasukan Nilai Siswa : "))
 
